@@ -112,15 +112,15 @@
 <tr style="border:none;">
 <td align="center" style="border:none;">
 
-<h2 align="center">🚀 Docter-Medical-Store-Website</h2>
+<h2 align="center">🚀 Private-School-Website</h2>
 
 <hr style="border:none; border-top:1px solid #30363d; width:80%;">
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/●-PHP-4F5D95?style=flat-square"/>
+<img src="https://img.shields.io/badge/●-Other-8892B0?style=flat-square"/>
 
-<img src="https://img.shields.io/badge/⭐-1-FF8E01?style=flat-square"/>
+<img src="https://img.shields.io/badge/⭐-0-FF8E01?style=flat-square"/>
 
 <img src="https://img.shields.io/badge/🍴-0-CCD6F6?style=flat-square"/>
 
@@ -128,7 +128,7 @@
 
 <br>
 
-<a href="https://github.com/AdeebTechLab/Docter-Medical-Store-Website">
+<a href="https://github.com/AdeebTechLab/Private-School-Website">
 <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-0A1628?style=for-the-badge&logo=github&logoColor=FF8E01&labelColor=0A1628&color=0A1628"/>
 </a>
 
@@ -189,13 +189,13 @@
 <tr style="border:none;">
 <td align="center" style="border:none;">
 
-<h2 align="center">🚀 Video-Editing-Portfolio-Adeeb-Tech-Lab-Website-with-admin-panel-</h2>
+<h2 align="center">🚀 Docter-Medical-Store-Website</h2>
 
 <hr style="border:none; border-top:1px solid #30363d; width:80%;">
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/●-TypeScript-3178c6?style=flat-square"/>
+<img src="https://img.shields.io/badge/●-PHP-4F5D95?style=flat-square"/>
 
 <img src="https://img.shields.io/badge/⭐-1-FF8E01?style=flat-square"/>
 
@@ -205,7 +205,7 @@
 
 <br>
 
-<a href="https://github.com/AdeebTechLab/Video-Editing-Portfolio-Adeeb-Tech-Lab-Website-with-admin-panel-">
+<a href="https://github.com/AdeebTechLab/Docter-Medical-Store-Website">
 <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-0A1628?style=for-the-badge&logo=github&logoColor=FF8E01&labelColor=0A1628&color=0A1628"/>
 </a>
 
@@ -226,7 +226,7 @@
 <tr style="border:none;">
 <td align="center" style="border:none;">
 
-<h2 align="center">🚀 Web-Development-Portfolio-Adeeb-Tech-Lab</h2>
+<h2 align="center">🚀 Video-Editing-Portfolio-Adeeb-Tech-Lab-Website-with-admin-panel-</h2>
 
 <hr style="border:none; border-top:1px solid #30363d; width:80%;">
 
@@ -242,7 +242,7 @@
 
 <br>
 
-<a href="https://github.com/AdeebTechLab/Web-Development-Portfolio-Adeeb-Tech-Lab">
+<a href="https://github.com/AdeebTechLab/Video-Editing-Portfolio-Adeeb-Tech-Lab-Website-with-admin-panel-">
 <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-0A1628?style=for-the-badge&logo=github&logoColor=FF8E01&labelColor=0A1628&color=0A1628"/>
 </a>
 
