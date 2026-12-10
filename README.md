@@ -112,15 +112,15 @@
 <tr style="border:none;">
 <td align="center" style="border:none;">
 
-<h2 align="center">🚀 Free-Course-Recommendation-System</h2>
+<h2 align="center">🚀 IUB-Portals-Chrome-Extension</h2>
 
 <hr style="border:none; border-top:1px solid #30363d; width:80%;">
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/●-JavaScript-f1e05a?style=flat-square"/>
+<img src="https://img.shields.io/badge/●-HTML-e34c26?style=flat-square"/>
 
-<img src="https://img.shields.io/badge/⭐-0-FF8E01?style=flat-square"/>
+<img src="https://img.shields.io/badge/⭐-1-FF8E01?style=flat-square"/>
 
 <img src="https://img.shields.io/badge/🍴-0-CCD6F6?style=flat-square"/>
 
@@ -128,7 +128,7 @@
 
 <br>
 
-<a href="https://github.com/AdeebTechLab/Free-Course-Recommendation-System">
+<a href="https://github.com/AdeebTechLab/IUB-Portals-Chrome-Extension">
 <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-0A1628?style=for-the-badge&logo=github&logoColor=FF8E01&labelColor=0A1628&color=0A1628"/>
 </a>
 
@@ -149,15 +149,15 @@
 <tr style="border:none;">
 <td align="center" style="border:none;">
 
-<h2 align="center">🚀 IUB-Portals-Chrome-Extension</h2>
+<h2 align="center">🚀 Free-Course-Recommendation-System</h2>
 
 <hr style="border:none; border-top:1px solid #30363d; width:80%;">
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/●-HTML-e34c26?style=flat-square"/>
+<img src="https://img.shields.io/badge/●-JavaScript-f1e05a?style=flat-square"/>
 
-<img src="https://img.shields.io/badge/⭐-1-FF8E01?style=flat-square"/>
+<img src="https://img.shields.io/badge/⭐-0-FF8E01?style=flat-square"/>
 
 <img src="https://img.shields.io/badge/🍴-0-CCD6F6?style=flat-square"/>
 
@@ -165,7 +165,7 @@
 
 <br>
 
-<a href="https://github.com/AdeebTechLab/IUB-Portals-Chrome-Extension">
+<a href="https://github.com/AdeebTechLab/Free-Course-Recommendation-System">
 <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-0A1628?style=for-the-badge&logo=github&logoColor=FF8E01&labelColor=0A1628&color=0A1628"/>
 </a>
 
