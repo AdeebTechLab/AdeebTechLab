@@ -149,23 +149,23 @@
 <tr style="border:none;">
 <td align="center" style="border:none;">
 
-<h2 align="center">🚀 Free-Course-Recommendation-System-AI-and-ML</h2>
+<h2 align="center">🚀 Adeeb-Technology-Lab-Website</h2>
 
 <hr style="border:none; border-top:1px solid #30363d; width:80%;">
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/●-JavaScript-f1e05a?style=flat-square"/>
+<img src="https://img.shields.io/badge/●-HTML-e34c26?style=flat-square"/>
 
-<img src="https://img.shields.io/badge/⭐-0-FF8E01?style=flat-square"/>
+<img src="https://img.shields.io/badge/⭐-3-FF8E01?style=flat-square"/>
 
-<img src="https://img.shields.io/badge/🍴-0-CCD6F6?style=flat-square"/>
+<img src="https://img.shields.io/badge/🍴-1-CCD6F6?style=flat-square"/>
 
 </p>
 
 <br>
 
-<a href="https://github.com/AdeebTechLab/Free-Course-Recommendation-System-AI-and-ML">
+<a href="https://github.com/AdeebTechLab/Adeeb-Technology-Lab-Website">
 <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-0A1628?style=for-the-badge&logo=github&logoColor=FF8E01&labelColor=0A1628&color=0A1628"/>
 </a>
 
@@ -189,13 +189,50 @@
 <tr style="border:none;">
 <td align="center" style="border:none;">
 
-<h2 align="center">🚀 College-LMS-Website</h2>
+<h2 align="center">🚀 Adeeb_Technology_Lab-App</h2>
 
 <hr style="border:none; border-top:1px solid #30363d; width:80%;">
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/●-JavaScript-f1e05a?style=flat-square"/>
+<img src="https://img.shields.io/badge/●-Kotlin-A97BFF?style=flat-square"/>
+
+<img src="https://img.shields.io/badge/⭐-2-FF8E01?style=flat-square"/>
+
+<img src="https://img.shields.io/badge/🍴-0-CCD6F6?style=flat-square"/>
+
+</p>
+
+<br>
+
+<a href="https://github.com/AdeebTechLab/Adeeb_Technology_Lab-App">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-0A1628?style=for-the-badge&logo=github&logoColor=FF8E01&labelColor=0A1628&color=0A1628"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+</td>
+
+
+<td width="50%" valign="top" align="center" style="border:none;">
+
+<table width="440" height="240" cellpadding="18" cellspacing="0" border="0" style="
+    border:none !important;
+    border-collapse:collapse;
+    background:transparent;
+  ">
+<tr style="border:none;">
+<td align="center" style="border:none;">
+
+<h2 align="center">🚀 RahamTV-App</h2>
+
+<hr style="border:none; border-top:1px solid #30363d; width:80%;">
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/●-Java-b07219?style=flat-square"/>
 
 <img src="https://img.shields.io/badge/⭐-1-FF8E01?style=flat-square"/>
 
@@ -205,44 +242,7 @@
 
 <br>
 
-<a href="https://github.com/AdeebTechLab/College-LMS-Website">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-0A1628?style=for-the-badge&logo=github&logoColor=FF8E01&labelColor=0A1628&color=0A1628"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-</td>
-
-
-<td width="50%" valign="top" align="center" style="border:none;">
-
-<table width="440" height="240" cellpadding="18" cellspacing="0" border="0" style="
-    border:none !important;
-    border-collapse:collapse;
-    background:transparent;
-  ">
-<tr style="border:none;">
-<td align="center" style="border:none;">
-
-<h2 align="center">🚀 Handwritten-to-text-Digit-Recognition-System-AI-ML</h2>
-
-<hr style="border:none; border-top:1px solid #30363d; width:80%;">
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/●-Python-3572A5?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/⭐-0-FF8E01?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/🍴-0-CCD6F6?style=flat-square"/>
-
-</p>
-
-<br>
-
-<a href="https://github.com/AdeebTechLab/Handwritten-to-text-Digit-Recognition-System-AI-ML">
+<a href="https://github.com/AdeebTechLab/RahamTV-App">
 <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-0A1628?style=for-the-badge&logo=github&logoColor=FF8E01&labelColor=0A1628&color=0A1628"/>
 </a>
 
