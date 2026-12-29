@@ -149,7 +149,47 @@
 <tr style="border:none;">
 <td align="center" style="border:none;">
 
-<h2 align="center">🚀 Adeeb_Jarvis</h2>
+<h2 align="center">🚀 Women-s-fashion-Cloth-lifestyle-E-commerce-store-Website</h2>
+
+<hr style="border:none; border-top:1px solid #30363d; width:80%;">
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/●-CSS-563d7c?style=flat-square"/>
+
+<img src="https://img.shields.io/badge/⭐-0-FF8E01?style=flat-square"/>
+
+<img src="https://img.shields.io/badge/🍴-0-CCD6F6?style=flat-square"/>
+
+</p>
+
+<br>
+
+<a href="https://github.com/AdeebTechLab/Women-s-fashion-Cloth-lifestyle-E-commerce-store-Website">
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-0A1628?style=for-the-badge&logo=github&logoColor=FF8E01&labelColor=0A1628&color=0A1628"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+</td>
+
+</tr>
+
+<tr style="border:none;">
+
+<td width="50%" valign="top" align="center" style="border:none;">
+
+<table width="440" height="240" cellpadding="18" cellspacing="0" border="0" style="
+    border:none !important;
+    border-collapse:collapse;
+    background:transparent;
+  ">
+<tr style="border:none;">
+<td align="center" style="border:none;">
+
+<h2 align="center">🚀 AI-Business-Intelligence-Data-Analytics-Platform-AI-ML</h2>
 
 <hr style="border:none; border-top:1px solid #30363d; width:80%;">
 
@@ -165,47 +205,7 @@
 
 <br>
 
-<a href="https://github.com/AdeebTechLab/Adeeb_Jarvis">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-0A1628?style=for-the-badge&logo=github&logoColor=FF8E01&labelColor=0A1628&color=0A1628"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-</td>
-
-</tr>
-
-<tr style="border:none;">
-
-<td width="50%" valign="top" align="center" style="border:none;">
-
-<table width="440" height="240" cellpadding="18" cellspacing="0" border="0" style="
-    border:none !important;
-    border-collapse:collapse;
-    background:transparent;
-  ">
-<tr style="border:none;">
-<td align="center" style="border:none;">
-
-<h2 align="center">🚀 Adeeb-Technology-Lab-Website</h2>
-
-<hr style="border:none; border-top:1px solid #30363d; width:80%;">
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/●-HTML-e34c26?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/⭐-3-FF8E01?style=flat-square"/>
-
-<img src="https://img.shields.io/badge/🍴-1-CCD6F6?style=flat-square"/>
-
-</p>
-
-<br>
-
-<a href="https://github.com/AdeebTechLab/Adeeb-Technology-Lab-Website">
+<a href="https://github.com/AdeebTechLab/AI-Business-Intelligence-Data-Analytics-Platform-AI-ML">
 <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-0A1628?style=for-the-badge&logo=github&logoColor=FF8E01&labelColor=0A1628&color=0A1628"/>
 </a>
 
@@ -226,15 +226,15 @@
 <tr style="border:none;">
 <td align="center" style="border:none;">
 
-<h2 align="center">🚀 Adeeb_Technology_Lab-App</h2>
+<h2 align="center">🚀 Daily-Habit-Tracker</h2>
 
 <hr style="border:none; border-top:1px solid #30363d; width:80%;">
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/●-Kotlin-A97BFF?style=flat-square"/>
+<img src="https://img.shields.io/badge/●-Other-8892B0?style=flat-square"/>
 
-<img src="https://img.shields.io/badge/⭐-2-FF8E01?style=flat-square"/>
+<img src="https://img.shields.io/badge/⭐-0-FF8E01?style=flat-square"/>
 
 <img src="https://img.shields.io/badge/🍴-0-CCD6F6?style=flat-square"/>
 
@@ -242,7 +242,7 @@
 
 <br>
 
-<a href="https://github.com/AdeebTechLab/Adeeb_Technology_Lab-App">
+<a href="https://github.com/AdeebTechLab/Daily-Habit-Tracker">
 <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-0A1628?style=for-the-badge&logo=github&logoColor=FF8E01&labelColor=0A1628&color=0A1628"/>
 </a>
 
